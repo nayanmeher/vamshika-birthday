@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vamshika's 1st birthday</title>
+<meta name="claude:search" content="A party invitation page for Vamshika's first birthday celebration. Guests read the date, time and venue, see a few photos from her first year and a countdown to the party. It looks like a soft pink and gold invitation card with floating balloons and sparkles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600;1,700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbe3ee;--bg2:#efe1f8;--card:#fffafc;--ink:#4a2860;--soft:#7d5a95;--rose:#c4467a;--rosed:#d65c8c;--gold:#c4963c;--goldl:#ecc878;--lav:#c8aae6;--pink:#f4a0be}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 55%,#fae2ec 100%);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+img,video{max-width:100%;display:block}
+.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.b{position:absolute;bottom:-160px;width:var(--w);height:calc(var(--w)*1.2);border-radius:50% 50% 48% 48%/55% 55% 45% 45%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.75) 0 12%,transparent 30%),var(--c);animation:rise var(--t) linear infinite;animation-delay:var(--d);opacity:.9}
+.b::after{content:"";position:absolute;left:50%;top:100%;width:1.5px;height:90px;background:rgba(160,120,160,.45);transform:translateX(-50%)}
+.b::before{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);border:6px solid transparent;border-bottom:8px solid var(--c);border-top:0}
+@keyframes rise{0%{transform:translateY(0) translateX(0) rotate(-3deg)}50%{transform:translateY(-60vh) translateX(18px) rotate(3deg)}100%{transform:translateY(-125vh) translateX(-10px) rotate(-3deg)}}
+.sp{position:absolute;width:14px;height:14px;background:var(--goldl);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:tw 2.6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes tw{0%,100%{transform:scale(.4);opacity:.4}50%{transform:scale(1.1);opacity:1}}
+main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:28px 16px 48px}
+.card{background:var(--card);border:2px solid var(--goldl);border-radius:28px;padding:34px 22px 30px;text-align:center;box-shadow:0 18px 50px rgba(150,70,120,.18)}
+.crown{width:84px;margin:0 auto 8px}
+.inv{color:var(--gold);font-weight:800;font-size:14px;letter-spacing:.06em;margin:0}
+.photo{position:relative;width:min(280px,72vw);margin:22px auto 10px}
+.photo img{width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;border:8px solid #fff;box-shadow:0 0 0 7px var(--goldl),0 14px 30px rgba(120,60,110,.25)}
+.one{position:absolute;right:-6px;bottom:4px;width:30%;aspect-ratio:1;border-radius:50%;background:var(--rosed);color:#fff;border:5px solid #fff;display:grid;place-items:center;font:700 clamp(36px,11vw,58px)/1 'Playfair Display',serif}
+.pr{font:italic 700 clamp(24px,6vw,30px)/1.15 'Playfair Display',serif;margin:20px 0 2px}
+h1{font:700 clamp(44px,13vw,64px)/1.05 'Playfair Display',serif;color:var(--rose);margin:0}
+.turn{font:700 clamp(26px,7vw,34px)/1.15 'Playfair Display',serif;margin:4px 0 6px}
+.cel{color:#8e5bb5;font-weight:700;font-size:19px;margin:0 0 22px}
+.det{display:grid;gap:16px;border-top:1.5px solid #f1dcb0;padding-top:22px}
+.det b{display:block;color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.08em}
+.det span{font-size:clamp(18px,4.8vw,21px);font-weight:700}
+.sign{font:italic 600 19px/1.3 'Playfair Display',serif;color:#8e5bb5;margin:22px 0 0}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:26px 0 8px}
+.count div{background:var(--card);border:1.5px solid var(--goldl);border-radius:18px;padding:12px 4px;text-align:center}
+.count strong{display:block;font:700 clamp(26px,8vw,36px)/1 'Playfair Display',serif;color:var(--rose)}
+.count small{font-size:13px;font-weight:700;color:var(--soft)}
+.cnote{text-align:center;color:var(--soft);font-weight:700;margin:0 0 6px}
+h2{font:700 clamp(28px,7vw,36px)/1.1 'Playfair Display',serif;color:var(--rose);text-align:center;margin:40px 0 16px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.gal figure{margin:0;background:#fff;padding:10px 10px 12px;border-radius:6px;box-shadow:0 10px 24px rgba(120,60,110,.18)}
+.gal figure:nth-child(odd){transform:rotate(-2deg)}.gal figure:nth-child(even){transform:rotate(2deg)}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover}
+footer{text-align:center;margin-top:40px;font:italic 600 20px/1.4 'Playfair Display',serif;color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.b,.sp{animation:none}.b{display:none}}
+</style>
+</head>
+<body>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<main>
+  <section class="card">
+    <svg class="crown" viewBox="0 0 140 92" aria-hidden="true"><path d="M8 80V30l30 26 32-48 32 48 30-26v50z" fill="#c4963c"/><rect x="8" y="80" width="124" height="10" fill="#c4963c"/><circle cx="8" cy="30" r="8" fill="#ecc878"/><circle cx="70" cy="8" r="8" fill="#ecc878"/><circle cx="132" cy="30" r="8" fill="#ecc878"/><circle cx="70" cy="66" r="8" fill="#ec78a0"/></svg>
+    <p class="inv">You are warmly invited</p>
+    <div class="photo"><img src="vamshika.jpg" alt="Vamshika smiling in a pink bow headband"><div class="one">1</div></div>
+    <p class="pr">Our little princess</p>
+    <h1>Vamshika</h1>
+    <p class="turn">is turning ONE!</p>
+    <p class="cel">1st Birthday Celebration</p>
+    <div class="det">
+      <div><b>DATE</b><span>Friday, 1st January 2027</span></div>
+      <div><b>TIME</b><span>6:00 PM onwards</span></div>
+      <div><b>VENUE</b><span>Our Residence, Nrushing Pada,<br>Paikmal, Bargarh</span></div>
+    </div>
+    <p class="sign">With love, Dolly &amp; Nayan<br>(Meher Family)</p>
+  </section>
+
+  <div class="count" id="count">
+    <div><strong id="cd">–</strong><small>days</small></div>
+    <div><strong id="ch">–</strong><small>hours</small></div>
+    <div><strong id="cm">–</strong><small>minutes</small></div>
+    <div><strong id="cs">–</strong><small>seconds</small></div>
+  </div>
+  <p class="cnote" id="cnote">until the party begins</p>
+
+  <h2>Her first year</h2>
+  <div class="gal">
+    <figure><img src="p8.jpg" alt="Vamshika at 8 months in a pink outfit" loading="lazy"></figure>
+    <figure><img src="snack.jpg" alt="Vamshika enjoying a snack at home" loading="lazy"></figure>
+    <figure><img src="p9.jpg" alt="Vamshika at 9 months in the garden" loading="lazy"></figure>
+    <figure><img src="p10.jpg" alt="Vamshika at 10 months with a toy car" loading="lazy"></figure>
+  </div>
+
+  <footer>We can't wait to celebrate with you!</footer>
+</main>
+<script>
+{
+  const sky = document.getElementById('sky');
+  const cols = ['#f4a0be', '#c8aae6', '#e8c480', '#fac4d6', '#f08cb0'];
+  let html = '';
+  for (let i = 0; i < 9; i++) {
+    const w = 38 + (i * 13) % 34, left = (i * 37 + 5) % 96;
+    html += `<div class="b" style="left:${left}%;--w:${w}px;--c:${cols[i % cols.length]};--t:${16 + (i * 7) % 11}s;--d:-${(i * 2.3).toFixed(1)}s"></div>`;
+  }
+  for (let i = 0; i < 14; i++) {
+    html += `<div class="sp" style="left:${(i * 53 + 11) % 97}%;top:${(i * 31 + 7) % 95}%;--d:-${(i * 0.37).toFixed(2)}s"></div>`;
+  }
+  sky.innerHTML = html;
+
+  const party = new Date('2027-01-01T18:00:00+05:30').getTime();
+  const el = id => document.getElementById(id);
+  const tick = () => {
+    let s = Math.floor((party - Date.now()) / 1000);
+    if (s <= 0) {
+      el('count').style.display = 'none';
+      el('cnote').textContent = Date.now() - party < 8 * 3600 * 1000 ? 'The party is on now!' : 'Thank you for celebrating with us!';
+      return;
+    }
+    const d = Math.floor(s / 86400); s -= d * 86400;
+    const h = Math.floor(s / 3600); s -= h * 3600;
+    const m = Math.floor(s / 60); s -= m * 60;
+    el('cd').textContent = d; el('ch').textContent = h; el('cm').textContent = m; el('cs').textContent = s;
+    setTimeout(tick, 1000);
+  };
+  tick();
+}
+</script>
+</body>
+</html>
